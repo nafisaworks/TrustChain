@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrustChain | Product Authenticity & Warranty</title>
+  <link rel="stylesheet" href="style copy.css">
+  <style>
+    .home-actions {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+    .home-card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      min-height: 230px;
+    }
+    .home-card .card-icon {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      margin-bottom: 16px;
+      border-radius: 13px;
+      background: var(--lav, #ececff);
+      color: var(--primary-dark, #4f50bd);
+      font-weight: 800;
+      font-size: 1.2rem;
+    }
+    .home-card h2 { margin: 0 0 10px; }
+    .home-card p { color: var(--muted, #68738a); line-height: 1.65; margin: 0 0 22px; }
+    .home-card .button { margin-top: auto; text-decoration: none; text-align: center; }
+    .home-intro { max-width: 720px; }
+    .home-intro .hero-copy { max-width: 610px; }
+    @media (max-width: 760px) {
+      .home-actions { grid-template-columns: 1fr; }
+      .home-card { min-height: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index copy.html"><span class="brand-mark">T</span>TrustChain</a>
+  </header>
+
+
+
+  <main class="page">
+    <section class="hero home-intro">
+      <p class="eyebrow">PRODUCT AUTHENTICITY · BLOCKCHAIN</p>
+      <h1>Trust what you own.</h1>
+      <p class="hero-copy">TrustChain helps you verify product authenticity, check warranty status, and keep track of ownership using blockchain technology.</p>
+      <p class="hero-copy">Choose where you want to go to get started.</p>
+    </section>
+
+    <section class="home-actions" aria-label="Choose a TrustChain portal">
+      <article class="panel home-card">
+        <div class="card-icon" aria-hidden="true">U</div>
+        <p class="eyebrow">FOR PRODUCT OWNERS</p>
+        <h2>User Portal</h2>
+        <p>View products you own, transfer ownership to another registered user, and review ownership history.</p>
+        <a class="button button-primary" href="user.html">Open User Portal</a>
+      </article>
+
+      <article class="panel home-card">
+        <div class="card-icon" aria-hidden="true">M</div>
+        <p class="eyebrow">FOR MANUFACTURERS</p>
+        <h2>Manufacturer Portal</h2>
+        <p>Register as a manufacturer, add products to the blockchain, and view products you have registered.</p>
+        <a class="button button-primary" href="manufacturer.html">Open Manufacturer Portal</a>
+      </article>
+
+      <article class="panel home-card">
+        <div class="card-icon" aria-hidden="true">✓</div>
+        <p class="eyebrow">AUTHENTICITY CHECK</p>
+        <h2>Verify Product</h2>
+        <p>Look up a product ID to check its recorded details and warranty status.</p>
+        <a class="button button-secondary" href="verify.html">Verify a Product</a>
+      </article>
+    </section>
+
+    <p class="footnote">Prototype: blockchain records are publicly readable. Never share your wallet recovery phrase.</p>
+  </main>
+
+  <footer><span>TrustChain</span><span>Product Authenticity &amp; Warranty</span></footer>
+</body>
+</html>

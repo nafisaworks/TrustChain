@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrustChain · User</title>
+  <link rel="stylesheet" href="style copy.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index copy.html"><span class="brand-mark">T</span>TrustChain</a>
+    <div class="wallet-area">
+      <span id="walletAddress" class="wallet-address">Wallet not connected</span>
+      <button id="connectWallet" class="button button-dark">Connect wallet</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">TRUSTCHAIN · USER</p>
+      <h1>Your products.</h1>
+      <p class="hero-copy">View what you own and manage transfers.</p>
+      <p id="connectionStatus" class="status" role="status"></p>
+      <p id="accountRole" class="role-summary">Connect your wallet to get started.</p>
+    </section>
+
+    <nav class="tabs" aria-label="TrustChain sections">
+      <a href="#account">Account</a>
+      <a href="#products">My products</a>
+      <a href="#transfer">Transfer</a>
+      <a href="#history">History</a>
+    </nav>
+
+    <section id="account" class="panel">
+      <div class="section-title">
+        <div><p class="eyebrow">ACCOUNT</p><h2>Wallet access</h2></div>
+      </div>
+      <div class="actions">
+        <button id="registerUser" class="button button-primary">Register as user</button>
+        <button id="registerManufacturer" class="button button-secondary">Manufacturer access</button>
+      </div>
+      <p id="userStatus" class="status"></p>
+      <p id="manufacturerStatus" class="status"></p>
+    </section>
+
+    <section id="products" class="panel">
+      <div class="section-title">
+        <div><p class="eyebrow">YOUR INVENTORY</p><h2>Products I own</h2></div>
+        <button id="refreshDashboard" class="button button-small button-secondary">Refresh</button>
+      </div>
+      <div id="ownedProducts" class="product-list">
+        <p class="muted">Connect your wallet to view products.</p>
+      </div>
+    </section>
+
+    <section id="transfer" class="panel">
+      <div class="section-title">
+        <div><p class="eyebrow">OWNERSHIP</p><h2>Transfer a product</h2></div>
+      </div>
+      <div class="form-grid">
+        <label>Product ID<input id="transferId" placeholder="TC-001"></label>
+        <label>Recipient wallet<input id="newOwner" placeholder="0x…"></label>
+      </div>
+      <button id="transferOwnership" class="button button-primary">Transfer ownership</button>
+      <p id="transferStatus" class="status"></p>
+    </section>
+
+    <section id="history" class="panel">
+      <div class="section-title">
+        <div><p class="eyebrow">RECORD</p><h2>Ownership history</h2></div>
+      </div>
+      <div id="ownershipHistory" class="history-list">
+        <p class="muted">Connect your wallet to load history.</p>
+      </div>
+      <p id="dashboardStatus" class="status"></p>
+    </section>
+
+    <p class="footnote">Prototype · Never share your wallet recovery phrase.</p>
+  </main>
+
+  <footer><span>TrustChain</span><span>Product Authenticity &amp; Warranty</span></footer>
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.5/dist/ethers.umd.min.js"></script>
+  <script src="app copy.js"></script>
+</body>
+</html>

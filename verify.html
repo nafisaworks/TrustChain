@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify Product | TrustChain</title>
+  <link rel="stylesheet" href="style copy.css">
+  <style>
+    .verify-layout { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr); gap:22px; align-items:start; }
+    .verify-card h2 { margin-top:0; }
+    .verify-form { display:flex; gap:10px; align-items:stretch; }
+    .verify-form input { flex:1; min-width:0; }
+    .verify-result { margin-top:18px; padding:16px; border:1px solid var(--line,#e1e6f0); border-radius:14px; background:#fafbff; min-height:54px; color:var(--ink,#172033); }
+    .verify-result:empty::before { content:'Product details will appear here.'; color:var(--muted,#68738a); }
+    .verify-result dl { display:grid; grid-template-columns:minmax(105px,.7fr) minmax(0,1.3fr); gap:10px 16px; margin:0; }
+    .verify-result dt { color:var(--muted,#68738a); font-weight:700; }
+    .verify-result dd { margin:0; overflow-wrap:anywhere; }
+    .verify-status { min-height:1.4em; margin:12px 0 0; color:var(--muted,#68738a); font-size:.92rem; }
+    .verify-status[data-kind="error"] { color:#b91c1c; }
+    .verify-status[data-kind="success"] { color:#15803d; }
+    .warranty-status { padding:16px; margin-top:14px; border-radius:12px; background:#f5f6fb; font-weight:700; }
+    @media (max-width:760px) { .verify-layout { grid-template-columns:1fr; } .verify-form { flex-direction:column; } .verify-form .button { width:100%; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index copy.html"><span class="brand-mark">T</span>TrustChain</a>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">PUBLIC PRODUCT CHECK</p>
+      <h1>Verify before you trust.</h1>
+      <p class="hero-copy">Check a product's recorded details and warranty status. No wallet connection required.</p>
+      <p id="verifyNetworkStatus" class="status" role="status">Connecting to the local TrustChain network…</p>
+    </section>
+
+    <section class="verify-layout">
+      <article class="panel verify-card">
+        <div class="section-title"><div><p class="eyebrow">AUTHENTICITY</p><h2>Product details</h2></div></div>
+        <label for="verifyId">Product ID</label>
+        <div class="verify-form">
+          <input id="verifyId" type="text" placeholder="e.g. TC_V2_001" autocomplete="off">
+          <button id="verifyProduct" class="button button-primary" type="button">Verify product</button>
+        </div>
+        <p id="publicVerifyStatus" class="verify-status" role="status">Enter a product ID to begin.</p>
+        <div id="productDetails" class="verify-result" aria-live="polite"></div>
+      </article>
+
+      <article class="panel verify-card">
+        <div class="section-title"><div><p class="eyebrow">WARRANTY</p><h2>Warranty status</h2></div></div>
+        <p>Use the same product ID to check whether its warranty is still valid.</p>
+        <button id="checkWarranty" class="button button-secondary" type="button">Check warranty</button>
+        <p id="warrantyResult" class="warranty-status" role="status">No warranty check yet.</p>
+        <p class="footnote">Public verification does not display the current owner's wallet address.</p>
+      </article>
+    </section>
+  </main>
+  <footer><span>TrustChain</span><span>Product Authenticity &amp; Warranty</span></footer>
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.5/dist/ethers.umd.min.js"></script>
+  <script src="verify.js"></script>
+</body>
+</html>

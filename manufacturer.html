@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrustChain · Manufacturer</title>
+  <link rel="stylesheet" href="style copy.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index copy.html"><span class="brand-mark">T</span>TrustChain</a>
+    <div class="wallet-area">
+      <span id="walletAddress" class="wallet-address">Wallet not connected</span>
+      <button id="connectWallet" class="button button-dark">Connect wallet</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">TRUSTCHAIN · MANUFACTURER</p>
+      <h1>Products you make.</h1>
+      <p class="hero-copy">Register products and manage your catalogue.</p>
+      <p id="connectionStatus" class="status" role="status"></p>
+      <p id="accountRole" class="role-summary">Connect your wallet to get started.</p>
+    </section>
+
+    <nav class="tabs" aria-label="TrustChain sections">
+      <a href="#account">Account</a>
+      <a href="#register">Register product</a>
+      <a href="#catalogue">My catalogue</a>
+      <a href="#history">History</a>
+    </nav>
+
+    <section id="account" class="panel">
+      <div class="section-title">
+        <div><p class="eyebrow">ACCOUNT</p><h2>Manufacturer access</h2></div>
+      </div>
+      <div class="actions">
+        <button id="registerUser" class="button button-primary">Register as user</button>
+        <button id="registerManufacturer" class="button button-secondary">Become a manufacturer</button>
+      </div>
+      <p id="userStatus" class="status"></p>
+      <p id="manufacturerStatus" class="status"></p>
+    </section>
+
+    <section id="register" class="panel">
+      <div class="section-title">
+        <div><p class="eyebrow">NEW PRODUCT</p><h2>Register a product</h2></div>
+      </div>
+      <div class="form-grid">
+        <label>Product ID<input id="productId" placeholder="TC-001"></label>
+        <label>Product name<input id="productName" placeholder="Product name"></label>
+        <label>Manufacturer<input id="manufacturerName" placeholder="Company name"></label>
+        <label>Warranty (months)<input id="warrantyMonths" type="number" min="0" step="1" placeholder="24"></label>
+      </div>
+      <button id="registerProduct" class="button button-primary">Register product</button>
+      <p id="registerStatus" class="status"></p>
+    </section>
+
+    <section id="catalogue" class="panel">
+      <div class="section-title">
+        <div><p class="eyebrow">YOUR CATALOGUE</p><h2>Products I registered</h2></div>
+        <button id="refreshDashboard" class="button button-small button-secondary">Refresh</button>
+      </div>
+      <div id="manufacturerProducts" class="product-list">
+        <p class="muted">Connect a manufacturer wallet to view products.</p>
+      </div>
+    </section>
+
+    <section id="history" class="panel">
+      <div class="section-title">
+        <div><p class="eyebrow">RECORD</p><h2>Product activity</h2></div>
+      </div>
+      <div id="ownershipHistory" class="history-list">
+        <p class="muted">Connect your wallet to load history.</p>
+      </div>
+      <p id="dashboardStatus" class="status"></p>
+    </section>
+
+    <p class="footnote">Prototype · Never share your wallet recovery phrase.</p>
+  </main>
+
+  <footer><span>TrustChain</span><span>Product Authenticity &amp; Warranty</span></footer>
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.5/dist/ethers.umd.min.js"></script>
+  <script src="app copy.js"></script>
+</body>
+</html>

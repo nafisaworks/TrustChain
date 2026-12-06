@@ -1,0 +1,26 @@
+node_modules/
+ganache-data/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+
+*.local-backup.js
+
+# Local backups and old designs
+backup_before_portal_redesign/
+backup_before_redesign_20261015_183937/
+*.local-backup.js
+app copy.js
+index copy.html
+style copy.css
+TrustChain.code-workspace
+
+# Local blockchain
+ganache-data/
+
+# Publishing backups - keep local
+backup_before_pages_publish/
+*.sepolia-backup.js
+*.pre-sepolia.js
